@@ -2,7 +2,7 @@
 
 This repository reproduces every computation in
 
-> Hawarey, M. (2026). Lucas Multipliers and Cycles with Three or Four Amplifications in GCD-Augmented Fibonacci Recurrences. *AIR Journal of Mathematics and Computational Sciences*. This will be updated once the paper is published.
+> Hawarey, M. (2026). Lucas Multipliers and Cycles with Three or Four Amplifications in GCD-Augmented Fibonacci Recurrences. *AIR Journal of Mathematics and Computational Sciences*. This paragraph will be updated with complete citation info once the paper is published.
 
 ## The objects
 
